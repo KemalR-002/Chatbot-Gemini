@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chatbox">
+        <div id="chat"></div>
+        <input id="input" placeholder="Ketik pesan..." onkeydown="if(event.key === 'Enter') send()"/>
+        <button onclick="send()">Kirim</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
